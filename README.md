@@ -1,121 +1,105 @@
-<h1 align="center">Arham Jamshaid</h1>
-
-<p align="center">
-  <b>AI Systems Engineering · Software Development · Hardware–Software Integration</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BS%20Computer%20Science-IBA%20Karachi-0f172a?style=flat-square&labelColor=14b8a6" alt="Degree" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Systems%20Engineering-0f172a?style=flat-square&labelColor=818cf8" alt="Focus" />
-  <img src="https://img.shields.io/badge/Research-Deepfake%20Detection-0f172a?style=flat-square&labelColor=38bdf8" alt="Research" />
-</p>
-
-<p align="center">
-  Computer Science undergraduate at IBA Karachi, passionate about building intelligent systems at the intersection of artificial intelligence, software engineering, and computer architecture.
+<h1 align="center">Arham Jamshaid</h1><p align="center">
+  <img src="https://img.shields.io/badge/AI%20SYSTEMS%20ENGINEERING-0F172A?style=for-the-badge&logoColor=ffffff" alt="AI Systems Engineering" />
+</p><h3 align="center">Building software. Integrating intelligence. Bridging software and hardware.</h3><p align="center">
+  Computer Science undergraduate at the Institute of Business Administration (IBA), Karachi.
+  My journey started with building software, evolved into integrating AI into real-world applications, and has led me to explore how intelligence can operate at the systems level.
   <br/><br/>
-  I am particularly interested in integrating AI into real-world software, developing efficient systems, and bridging the gap between software and hardware.
-  <br/><br/>
-  From building AI-powered applications to running language model inference inside an operating system, I enjoy engineering solutions across different layers of the computing stack.
-</p>
+  I am now particularly passionate about AI systems engineering and hardware–software co-design: understanding how models, operating systems, and computer architecture can work together to build more intelligent and computationally efficient systems.
+</p><p align="center">
+  <a href="https://www.linkedin.com/in/arham-jamshaid-997ab7293"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/arhamjamshaid/"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=fbbf24" alt="LeetCode" /></a>
+  <a href="mailto:arhamjamshaid2003@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2dd4bf" alt="Email" /></a>
+</p>Across the computing stack
+Software engineering	AI integration	Systems engineering	Hardware–software co-design
+Building real-world products	Making applications intelligent	Running AI within resource-constrained environments	Exploring efficient computation across hardware and software
+Full-stack & backend	LLMs, computer vision & automation	xv6, concurrency & memory management	RISC-V, vector computing & CUDA
+Engineering in practice
+<table>
+  <tr>
+    <td align="center"><strong>200+</strong><br/><sub>Clients supported by RespiraEdge</sub></td>
+    <td align="center"><strong>&gt;2×</strong><br/><sub>Baseline BLEU in Qwen fine-tuning</sub></td>
+    <td align="center"><strong>50+</strong><br/><sub>Research participants</sub></td>
+    <td align="center"><strong>220+</strong><br/><sub>Products in Fresh Mart</sub></td>
+  </tr>
+</table>Systems & low-level computing
+Project	Engineering outcome
+LLM Inference in xv6	Built a functional text-generation system inside the xv6 teaching operating system. Implemented multithreaded matrix multiplication under tight memory and computational constraints, demonstrating that LLM inference could run within the OS environment.
+Radix-2 FFT in RISC-V Vector Assembly	Implemented bit-reversal and vectorized butterfly operations for a 1,024-point FFT. Produced outputs matching expected results in 5,120 butterfly operations, with O(N log N) algorithmic complexity.
+Applied AI & intelligent automation
+Project	Engineering outcome
+Qwen3-0.6B Fine-Tuning	Applied LoRA supervised fine-tuning and Direct Preference Optimization (DPO). More than doubled baseline BLEU and improved BERTScore across five experimental trials, evaluated on a small prompt set.
+AI + RPA Profile-to-Resume Converter	Built a robotic process automation workflow that searches for prospective candidates, extracts their LinkedIn profile data, and passes the information to AI models for content refinement. The system generates a consistently formatted PDF résumé, reducing manual preparation time and unnecessary LLM calls by leaving repetitive operations to rule-based automation.
+Fresh Mart — KraveMart Internship	Developed a grocery app prototype using Django REST Framework and React Native, supporting 220+ products across 15 categories. Integrated AI to turn photographed or written shopping lists into matched cart items. KraveMart subsequently introduced similar functionality in its own app.
+Profile-to-Resume workflow
 
-<p align="center">
-  <a href="https://arham-jamshaid.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=vercel&logoColor=14b8a6" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/arham-jamshaid-997ab7293"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/arhamjamshaid/"><img src="https://img.shields.io/badge/LeetCode-0f172a?style=flat-square&logo=leetcode&logoColor=fbbf24" alt="LeetCode" /></a>
-  <a href="mailto:arhamjamshaid2003@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=14b8a6" alt="Email" /></a>
-</p>
+Candidate search → RPA data extraction → AI content refinement → Formatted PDF résumé
+Software engineering & products
+Project	Engineering outcome
+RespiraEdge	Built and shipped a respiratory care operations platform supporting 200+ clients, connecting healthcare facilities, therapists, and administrators. Integrated scheduling, activity logs, role-based access, reports, and QuickBooks billing.
+CardShare	Co-founded a pre-launch platform for sharing online discounts without exchanging confidential card details. Reached approximately 100 pre-launch registrations; 92.5% of surveyed IBA respondents expressed interest.
+BizzFinancials	Developed a personal finance application with AI-generated spending insights and integrated Plaid and Stripe sandbox workflows for transaction tracking and payments.
+Research
+Human-Guided Deepfake Detection
+Final-year research · IBA Karachi · 2026–Present
+Supervisor: Dr. Rizwan Ahmed Khan
 
----
-
-### About
-
-- BS Computer Science at the Institute of Business Administration (IBA), Karachi (2023–2027)
-- Interested in AI systems engineering and hardware–software integration
-- Conducting final-year research in human-guided deepfake detection using eye-tracking and human annotations
-- Full-Stack Engineer building real-world software solutions
-- Co-founder of CardShare
-- Enthusiastic about operating systems, computer architecture, and low-level programming
-
-### Engineering Interests
-
-- **AI Systems Engineering:** Integrating artificial intelligence into reliable, efficient, and scalable software systems.
-- **Hardware–Software Co-design:** Exploring how algorithms, software, and hardware architectures can work together to improve computational efficiency.
-- **Systems Programming:** Operating systems, memory management, concurrency, and low-level programming.
-- **Artificial Intelligence:** LLM fine-tuning, model optimization, computer vision, and human-centered AI.
-- **Software Engineering:** Developing end-to-end applications that solve real-world problems.
-- **Computer Architecture:** RISC-V, parallel computing, and hardware-aware optimization.
-
-### Tech Stack
-
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=14b8a6" alt="Python" />
-<img src="https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=14b8a6" alt="C" />
-<img src="https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=cplusplus&logoColor=14b8a6" alt="C++" />
-<img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=14b8a6" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=14b8a6" alt="SQL" />
-
-**Artificial Intelligence & Machine Learning**<br/>
-<img src="https://img.shields.io/badge/TensorFlow-0f172a?style=flat-square&logo=tensorflow&logoColor=818cf8" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/scikit--learn-0f172a?style=flat-square&logo=scikitlearn&logoColor=818cf8" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Hugging%20Face-0f172a?style=flat-square&logo=huggingface&logoColor=818cf8" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/MLflow-0f172a?style=flat-square&logo=mlflow&logoColor=818cf8" alt="MLflow" />
-<img src="https://img.shields.io/badge/LoRA-0f172a?style=flat-square" alt="LoRA" />
-<img src="https://img.shields.io/badge/DPO-0f172a?style=flat-square" alt="DPO" />
-
-**Systems & Computer Architecture**<br/>
-<img src="https://img.shields.io/badge/RISC--V-0f172a?style=flat-square&logo=riscv&logoColor=f97316" alt="RISC-V" />
-<img src="https://img.shields.io/badge/xv6-0f172a?style=flat-square" alt="xv6" />
-<img src="https://img.shields.io/badge/Verilog-0f172a?style=flat-square" alt="Verilog" />
-<img src="https://img.shields.io/badge/CUDA-0f172a?style=flat-square&logo=nvidia&logoColor=76b900" alt="CUDA" />
-<img src="https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=f97316" alt="Linux" />
-<img src="https://img.shields.io/badge/Multithreading-0f172a?style=flat-square" alt="Multithreading" />
-<img src="https://img.shields.io/badge/Assembly-0f172a?style=flat-square" alt="Assembly" />
-
-**Software Development & Backend**<br/>
-<img src="https://img.shields.io/badge/Django-0f172a?style=flat-square&logo=django&logoColor=38bdf8" alt="Django" />
-<img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=38bdf8" alt="FastAPI" />
-<img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
-<img src="https://img.shields.io/badge/React%20Native-0f172a?style=flat-square&logo=react&logoColor=38bdf8" alt="React Native" />
-<img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=38bdf8" alt="Node.js" />
-<img src="https://img.shields.io/badge/Flutter-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8" alt="Flutter" />
-
-**Data & Development Tools**<br/>
-<img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=fbbf24" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=fbbf24" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Power%20BI-0f172a?style=flat-square&logo=powerbi&logoColor=fbbf24" alt="Power BI" />
-<img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=fbbf24" alt="Git" />
-
----
-
-### Selected Work
-
-| Project | Description |
-|---|---|
-| **LLM Inference in xv6** | Implemented language model inference inside a teaching operating system, exploring multithreaded matrix multiplication and computational constraints. |
-| **Radix-2 FFT in RISC-V Vector Assembly** | Implemented a vectorized Fast Fourier Transform using bit-reversal and butterfly operations, exploring hardware-aware computation. |
-| **Human-Guided Deepfake Detection** | Ongoing final-year research exploring teacher-student architectures that incorporate eye-tracking and human annotations to improve model generalization. |
-| **Qwen3-0.6B Fine-Tuning** | Applied LoRA and DPO fine-tuning, more than doubling baseline BLEU on a small evaluation set and improving BERTScore. |
-| **Fresh Mart — KraveMart Internship** | Developed a grocery application prototype integrating AI-powered shopping-list recognition with Django REST Framework and React Native. |
-| **LinkedIn Profile-to-Resume Converter** | Developed an AI and RPA pipeline that automates profile extraction, content refinement, and resume generation. |
-| **CardShare** | Co-founded a startup exploring a new approach to sharing bank-card discounts without exchanging sensitive card details. |
-
----
-
-### Problem Solving
-
+Investigating whether human visual attention can help deepfake detection models generalize to unseen image generators.
+- Collected eye-tracking and pixel-level annotation data from 50+ participants using Tobii Pro Fusion and human-marked regions of interest.
+- Developing a multimodal teacher–student architecture that learns from human attention during training while requiring only images at inference time.
+- Planned evaluation against an image-only baseline using ROC-AUC on unseen generators.
+Study targets: 112 participants · 1,292 images · 10,304 trials · 6 generator families.
+Technical toolkit
+Programming
+<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logoColor=2dd4bf&logo=python" alt="Python" />
+<img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logoColor=2dd4bf&logo=c" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logoColor=2dd4bf&logo=cplusplus" alt="C++" />
+<img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logoColor=2dd4bf&logo=javascript" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logoColor=2dd4bf&logo=postgresql" alt="SQL" />
+AI & machine learning
+<img src="https://img.shields.io/badge/TensorFlow-0F172A?style=flat-square&logoColor=a5b4fc&logo=tensorflow" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logoColor=a5b4fc&logo=scikitlearn" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Transformers-0F172A?style=flat-square&logoColor=a5b4fc&logo=huggingface" alt="Transformers" />
+<img src="https://img.shields.io/badge/LoRA-0F172A?style=flat-square&logoColor=a5b4fc" alt="LoRA" />
+<img src="https://img.shields.io/badge/DPO-0F172A?style=flat-square&logoColor=a5b4fc" alt="DPO" />
+<img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logoColor=a5b4fc&logo=mlflow" alt="MLflow" />
+Systems & architecture
+<img src="https://img.shields.io/badge/RISC--V-0F172A?style=flat-square&logoColor=fbbf24&logo=riscv" alt="RISC-V" />
+<img src="https://img.shields.io/badge/xv6-0F172A?style=flat-square&logoColor=fbbf24" alt="xv6" />
+<img src="https://img.shields.io/badge/Verilog-0F172A?style=flat-square&logoColor=fbbf24" alt="Verilog" />
+<img src="https://img.shields.io/badge/CUDA%20Python-0F172A?style=flat-square&logoColor=fbbf24&logo=nvidia" alt="CUDA Python" />
+<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logoColor=fbbf24&logo=linux" alt="Linux" />
+<img src="https://img.shields.io/badge/Multithreading-0F172A?style=flat-square&logoColor=fbbf24" alt="Multithreading" />
+<img src="https://img.shields.io/badge/Assembly-0F172A?style=flat-square&logoColor=fbbf24" alt="Assembly" />
+Full-stack & backend
+<img src="https://img.shields.io/badge/Django-0F172A?style=flat-square&logoColor=38bdf8&logo=django" alt="Django" />
+<img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logoColor=38bdf8&logo=fastapi" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logoColor=38bdf8&logo=flask" alt="Flask" />
+<img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logoColor=38bdf8&logo=react" alt="React" />
+<img src="https://img.shields.io/badge/React%20Native-0F172A?style=flat-square&logoColor=38bdf8&logo=react" alt="React Native" />
+<img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logoColor=38bdf8&logo=nodedotjs" alt="Node.js" />
+<img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logoColor=38bdf8&logo=flutter" alt="Flutter" />
+Data & developer tools
+<img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logoColor=94a3b8&logo=postgresql" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logoColor=94a3b8&logo=mysql" alt="MySQL" />
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logoColor=94a3b8&logo=pandas" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logoColor=94a3b8&logo=numpy" alt="NumPy" />
+<img src="https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logoColor=94a3b8&logo=powerbi" alt="Power BI" />
+<img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logoColor=94a3b8&logo=git" alt="Git" />
+<img src="https://img.shields.io/badge/RPA-0F172A?style=flat-square&logoColor=94a3b8" alt="RPA" />Education & recognition
+BS Computer Science · Institute of Business Administration, Karachi
+2023 – Expected 2027
+- Relevant coursework: Operating Systems, Computer Architecture, Artificial Intelligence, Software Engineering, and Deep Learning for NLP.
+- NVIDIA — Fundamentals of Accelerated Computing with CUDA Python.
+- DataCamp — Supervised Learning with scikit-learn, Introduction to MLflow, and Introduction to Git.
+- 100% merit scholarship at Cedar College; A-Level and O-Level gold medals.
+Problem solving & GitHub activity
 <p align="center">
   <img height="165" src="https://leetcard.jacoblin.cool/arhamjamshaid?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
-</p>
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ARHAMJAMSHAID2003&show_icons=true&hide_border=true&bg_color=0f172a&title_color=14b8a6&icon_color=818cf8&text_color=cbd5e1&ring_color=38bdf8&hide=issues" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARHAMJAMSHAID2003&layout=compact&hide_border=true&bg_color=0f172a&title_color=14b8a6&text_color=cbd5e1" alt="Top languages" />
-</p>
-
----
-
-<p align="center">
-  <i>Building intelligent systems, from the application layer down to the architecture that powers them.</i>
+</p><p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ARHAMJAMSHAID2003&show_icons=true&hide_border=true&bg_color=0f172a&title_color=2dd4bf&icon_color=818cf8&text_color=cbd5e1&ring_color=38bdf8&hide=issues" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARHAMJAMSHAID2003&layout=compact&hide_border=true&bg_color=0f172a&title_color=2dd4bf&text_color=cbd5e1" alt="Top languages" />
+</p><p align="center">
+  <b>Software → Intelligence → Systems → Architecture</b>
+</p><p align="center">
+  <i>Building intelligent systems from the application layer to the architecture that powers them.</i>
 </p>
