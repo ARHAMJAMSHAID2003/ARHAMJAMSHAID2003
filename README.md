@@ -9,7 +9,8 @@
 
 <p align="center">
   CS undergraduate at IBA Karachi, interested in AI/ML, human-centered computer vision, and building reliable software.<br/>
-  I enjoy turning research ideas and real-world problems into working systems.
+  I also enjoy systems and hardware, from operating systems and computer architecture to low-level and RISC-V programming.<br/>
+  I like turning research ideas and real-world problems into working systems.
 </p>
 
 <p align="center">
