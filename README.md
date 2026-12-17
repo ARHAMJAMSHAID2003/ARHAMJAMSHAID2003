@@ -41,6 +41,14 @@ I collected eye-tracking data and pixel-level annotations from **50+ participant
 - **CardShare** — I co-founded a discount-sharing platform that keeps card details private. We reached **about 100 pre-launch registrations**, with **92.5% interest** among surveyed IBA respondents.
 - **BizzFinancials** — I built a personal finance app with AI spending insights and sandbox integrations for Plaid and Stripe.
 
+## Client websites
+
+I built these three websites for clients. Together, they’ve attracted **thousands of visits**.
+
+- [Radiance Digital](https://radiancedigital.org/)
+- [Silver Thread Book Publishing](https://silverthreadbookpublishing.com/)
+- [American Web Kiosk](https://www.americanwebkiosk.com/)
+
 <details>
 <summary><strong>Engineering toolkit</strong></summary>
 
