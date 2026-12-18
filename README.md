@@ -16,30 +16,17 @@ Adding AI to apps led me to study how models run inside an operating system. Tod
 - **LLM inference in xv6** — I used multithreaded matrix multiplication to generate text under tight memory limits. [Base OS](https://github.com/ARHAMJAMSHAID2003/xv6-riscv)
 - **Radix-2 FFT** — I used bit reversal and RISC-V vector assembly to reproduce the expected **1,024-point spectrum** in **5,120 butterfly operations**.
 
-## Human-guided deepfake detection
-
-*Ongoing final-year research · IBA Karachi · Supervised by Dr. Rizwan Ahmed Khan*
-
-I collected eye-tracking data and pixel-level annotations from **50+ participants**. I’m developing a teacher–student model that learns from their visual attention.
-
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/attention-compact.svg">
-  <img width="100%" src="./assets/attention.svg" alt="Model in development. Images, gaze and pixel masks guide a multimodal teacher. Distillation trains a student that needs only the image at inference.">
-</picture>
-
-**Planned test** — Will attention guidance improve ROC AUC over an image-only baseline on unseen deepfake generators?
-
 ## Applied AI & automation
 
 - **[Qwen3-0.6B](https://github.com/ARHAMJAMSHAID2003/Instruction-Preference-Fine-Tuning-of-Qwen3-0.6B-using-LoRA-SFT-DPO)** — With LoRA and DPO, my best run **more than doubled baseline BLEU** and improved BERTScore on a small test set.
 - **LinkedIn to PDF résumé** — My RPA bot handles candidate search, profile extraction and PDF formatting. Using AI only to refine the text reduced manual prep time and LLM calls.
-- **[Fresh Mart](https://github.com/ARHAMJAMSHAID2003/Grocery-Shopping-App) · KraveMart internship** — I used AI to turn photographed or typed grocery lists into carts across **220+ products in 15 categories**. KraveMart later introduced a similar feature.
+- **[Fresh Mart](https://github.com/ARHAMJAMSHAID2003/Grocery-Shopping-App) · KraveMart internship** — I built a React Native and Django REST prototype that uses AI to match photographed or typed grocery lists to **220+ products in 15 categories** and fill an editable cart. KraveMart later introduced a similar feature.
 
 ## Software & ventures
 
-- **RespiraEdge** — I shipped a respiratory care platform with scheduling, visit reports and QuickBooks billing for **200+ clients**.
+- **RespiraEdge** — I shipped a respiratory care platform for **200+ clients**, connecting facilities, therapists and administrators. I built scheduling and visit reports, then integrated QuickBooks to keep facility invoices separate from clinical details.
 - **CardShare** — I co-founded a discount-sharing platform that keeps card details private. We reached **about 100 pre-launch registrations**, with **92.5% interest** among surveyed IBA respondents.
-- **BizzFinancials** — I built a personal finance app with AI spending insights and sandbox integrations for Plaid and Stripe.
+- **BizzFinancials · International client project** — I built a personal finance app that tracks income and expenses and uses AI to explain spending patterns. I integrated Plaid Sandbox for bank account linking and transaction sync, and Stripe Sandbox for payment workflows.
 
 ## Client websites
 
@@ -48,6 +35,9 @@ I built these three websites for clients. Together, they’ve attracted **thousa
 - [Radiance Digital](https://radiancedigital.org/)
 - [Silver Thread Book Publishing](https://silverthreadbookpublishing.com/)
 - [American Web Kiosk](https://www.americanwebkiosk.com/)
+
+**Human-guided deepfake detection · Ongoing research at IBA Karachi**<br>
+I’m studying whether human attention helps detectors spot fakes from unseen generators. I collected eye-tracking data and pixel-level annotations from **50+ participants**.
 
 <details>
 <summary><strong>Engineering toolkit</strong></summary>
