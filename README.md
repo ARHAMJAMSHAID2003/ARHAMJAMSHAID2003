@@ -9,7 +9,7 @@
   <a href="mailto:arhamjamshaid2003@gmail.com">Email</a>
 </p>
 
-Adding AI to apps led me to study how models run inside an operating system. Today I’m exploring **hardware–software co-design** to move less data per generated token.
+I went from building AI features for apps to running a language model inside **xv6**. Now I’m exploring how to design hardware and software together to make AI run more efficiently.
 
 ## Systems & architecture
 
