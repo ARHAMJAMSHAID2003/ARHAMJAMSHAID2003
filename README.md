@@ -9,7 +9,7 @@
   <a href="mailto:arhamjamshaid2003@gmail.com">Email</a>
 </p>
 
-I went from building AI features for apps to running a language model inside **xv6**. Now I’m exploring how to design hardware and software together to make AI run more efficiently.
+My journey started with software engineering and evolved into AI systems engineering. I’m now exploring how hardware and software can be designed together to make intelligent systems faster and more efficient.
 
 ## Systems & architecture
 
